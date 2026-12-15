@@ -5,8 +5,8 @@ Primeiro projeto de modelagem 3D desenvolvido no Blender, explorando criação d
 ![Render da Xícara](renders/render.png)
 
 ## 📂 Arquivos do Repositório
-* `xicara.blend`: Arquivo fonte editável do Blender.
-* `xicara.glb`: Modelo 3D otimizado (clique nele aqui no GitHub para visualizar e girar em 3D direto no navegador).
+* `xícara.blend`: Arquivo fonte editável do Blender.
+* `xícara.glb`: Modelo 3D otimizado (clique nele aqui no GitHub para visualizar e girar em 3D direto no navegador).
 * `renders/`: Imagens finais renderizadas.
 
 ## 🛠️ Ferramentas e Técnicas
